@@ -16,14 +16,7 @@ This project focuses on the classification of aerosols across the African contin
 | **Aerosol Classification** | The project successfully classifies aerosols into four primary types: dust, urban, biomass burning, and mixed aerosols. |
 | **Data-Driven Insights** | The analysis demonstrates that dust aerosols have the highest contribution among the sites studied, which is consistent with the region's status as a major global dust source. |
 
----
 
-## Usage
-
-1.  Download both the `aerosolafrica.ipynb` notebook and the `africa.csv` data file.
-2.  Place both files in the same directory.
-3.  Launch Jupyter Notebook and open `aerosolafrica.ipynb`.
-4.  Run the cells sequentially to see the full data processing, analysis, and visualization of the results.
 
 ---
 
